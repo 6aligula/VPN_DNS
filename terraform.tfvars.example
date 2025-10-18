@@ -1,0 +1,2 @@
+# Rename this file to terraform.tfvars and fill in your project ID
+project_id = "your-gcp-project-id"
